@@ -1,8 +1,10 @@
 # Said Ahrikenchikh
 
-Embedded systems and software engineer based in Algeria. Working with microcontrollers, embedded C/C++, and Android applications.
+Embedded systems, mobile, and web engineer based in Paris, France. Master's degree in Embedded Systems Electronics (UMMTO, 2025, ENIC-NARIC Level 7), starting Mastère 1 in Mobile Development & IoT at ESGI Paris (January 2027).
 
-* Email: berbersoft15@gmail.com
+* Email: berbersoft@gmail.com
+* Phone: +33 7 44 43 44 10
+* Portfolio: https://berbersoft02-portfolio.vercel.app
 * LinkedIn: https://linkedin.com/in/said-ahrikenchikh
 * GitHub: https://github.com/berbersoft02
 
@@ -11,33 +13,35 @@ Embedded systems and software engineer based in Algeria. Working with microcontr
 ## Projects
 
 ### Sign Language Translation System
-Master's thesis project (UMMTO, 2025). Real-time hand gesture recognition on Android using MediaPipe and CameraX, with text-to-speech output.
+Master's thesis project (UMMTO, 2025). Awarded the national "Innovative Project" label (19/20). Real-time hand gesture recognition on Android using MediaPipe and CameraX, with text translation and speech synthesis.
 * Repository: https://github.com/berbersoft02/Traducteursignestext
-* Languages and tools: Kotlin, MediaPipe, Python
+* Tech: Kotlin, CameraX, MediaPipe, TensorFlow, Python
 
-### Saydaliati
-Android and iOS app to find open pharmacies nearby using OpenStreetMap and Overpass API data. Supports Arabic, French, and English.
-* Repository: https://github.com/berbersoft02/saydaliati
-* Languages and tools: Flutter, Dart, OpenStreetMap
+### FISHAO Reborn
+Real-time multiplayer browser fishing game with mobile support.
+* Live: https://fishao.site
+* Tech: Node.js, JavaScript, HTML5 Canvas, Python, Linux VPS
 
-### SettiFlow
-Android water intake reminder app with Room database and WorkManager alerts.
+### Setti
+Voice-assisted Android app for daily hydration reminders for seniors.
 * Repository: https://github.com/berbersoft02/Setti
-* Languages and tools: Kotlin, Jetpack Compose, Room
+* Tech: Kotlin, Jetpack Compose
 
-### LPlayer Ad-Free Mod
-Reverse engineering case study on LPlayer: decompiled with Apktool, bypassed PairIP integrity checks, and disabled ad networks in Smali bytecode.
-* Repository: https://github.com/berbersoft02/lplayer-adfree
-* Languages and tools: Smali, Apktool, JADX
+### SoraniFrenchApp
+Offline Android app for Sorani Kurdish speakers learning French.
+* Repository: https://github.com/berbersoft02/SoraniFrenchApp
+* Tech: Kotlin
 
 ### Hardware and Microcontrollers
-* ESP32 environmental sensing node with Wi-Fi and MQTT telemetry.
-* Arduino DC motor speed control using optical encoder feedback and PWM.
+* ESP32 + DHT22 weather station with a responsive web UI hosted over Wi-Fi.
+* Arduino closed-loop motor speed control with speed sensor and PWM controller.
 
 ---
 
 ## Technical Skills
 
-* Languages: C, C++, Kotlin, Java, Python, Dart, VHDL
-* Hardware: ESP32, STM32, Arduino, UART, SPI, I2C
-* Mobile and Tools: Android SDK, Jetpack Compose, Flutter, Git, Linux
+* Embedded and Hardware: Arduino, ESP32, STM32, VHDL, microcontrollers, sensors, PWM
+* Web and Mobile: Next.js 15, React 19, TypeScript, JavaScript, HTML5 Canvas, CSS3, Tailwind CSS, Android (Kotlin, Java, Jetpack Compose, CameraX), Vercel, Netlify, Cloudinary
+* AI and Data: TensorFlow, MediaPipe, computer vision, real-time on-device inference
+* Languages: C, C++, JavaScript, Node.js, Kotlin, Java, Python, MATLAB
+* Tools: MATLAB, Simulink, Proteus, VS Code, Git, Linux
